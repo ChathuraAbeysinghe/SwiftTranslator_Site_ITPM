@@ -1,0 +1,13 @@
+{
+  "name": "itpm-assignment-playwright",
+  "version": "1.0.0",
+  "description": "Playwright POM Assignment for SwiftTranslator - IT23829206",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx playwright test",
+    "report": "npx playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.40.0"
+  }
+}
